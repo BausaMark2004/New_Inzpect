@@ -1,0 +1,11 @@
+/* Brand-specific classes extracted from inline styles */
+.brand-handwriting {
+  font-family: 'Lucida Handwriting', cursive;
+  font-style: italic;
+  display: inline-block;
+  transform: skewX(-20deg);
+}
+
+.brand-times {
+  font-family: 'Times New Roman', serif;
+}

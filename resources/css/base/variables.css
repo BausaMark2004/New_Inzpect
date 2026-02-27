@@ -1,0 +1,6 @@
+/* Base variables for colors and spacing */
+:root {
+  --brand-yellow: #FFEE00;
+  --brand-indigo: #4F46E5;
+  --brand-indigo-600: #4338CA;
+}

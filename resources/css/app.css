@@ -1,0 +1,21 @@
+/* 1️⃣ ALL IMPORTS FIRST — walang kahit ano sa taas */
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@import "./base/variables.css";
+@import "./base/typography.css";
+@import "./components/brand.css";
+@import "./components/navbar.css";
+@import "./components/footer.css";
+@import "./pages/hero.css";
+
+/* 2️⃣ Import Tailwind (v4 way) */
+@import "tailwindcss";
+
+/* 3️⃣ Optional global styles */
+body {
+  font-family: "Inter", sans-serif;
+}

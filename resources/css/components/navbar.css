@@ -1,0 +1,8 @@
+/* Minimal component CSS for navbar-specific tweaks (prefer Tailwind for layout) */
+.navbar-brand {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Keep this file intentionally small - Tailwind utilities cover most styling */
